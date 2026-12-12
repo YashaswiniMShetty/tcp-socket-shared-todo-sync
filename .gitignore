@@ -1,0 +1,6 @@
+*.class
+*.jar
+tasks.db
+tasks.txt
+.DS_Store
+Thumbs.db
